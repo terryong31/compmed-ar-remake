@@ -1,0 +1,9 @@
+fastapi
+google-genai
+langchain
+langchain-google-genai
+supabase
+uvicorn
+pytest
+requests
+dotenv
